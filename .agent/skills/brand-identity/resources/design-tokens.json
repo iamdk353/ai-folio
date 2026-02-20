@@ -1,0 +1,92 @@
+{
+  "brand": {
+    "name": "Portfolio Builder SaaS",
+    "logoSrc": "/v0-logo.png",
+    "theme": "dark-first"
+  },
+  "colors": {
+    "note": "Colors use OKLCH color space. Dark mode is the primary visual mode for this project.",
+    "light": {
+      "background": "oklch(1 0 0)",
+      "foreground": "oklch(0.145 0 0)",
+      "primary": "oklch(0.205 0 0)",
+      "primaryForeground": "oklch(0.985 0 0)",
+      "secondary": "oklch(0.97 0 0)",
+      "muted": "oklch(0.97 0 0)",
+      "mutedForeground": "oklch(0.556 0 0)",
+      "border": "oklch(0.922 0 0)",
+      "ring": "oklch(0.708 0 0)"
+    },
+    "dark": {
+      "background": "oklch(0.145 0 0)",
+      "foreground": "oklch(0.985 0 0)",
+      "primary": "oklch(0.985 0 0)",
+      "primaryForeground": "oklch(0.205 0 0)",
+      "secondary": "oklch(0.269 0 0)",
+      "muted": "oklch(0.269 0 0)",
+      "mutedForeground": "oklch(0.708 0 0)",
+      "border": "oklch(0.269 0 0)",
+      "ring": "oklch(0.439 0 0)"
+    },
+    "brand": {
+      "orange": {
+        "500": "#f97316",
+        "600": "#ea580c",
+        "note": "Primary brand/CTA color. Used for buttons, glows, neon threads, and accents."
+      },
+      "orangeLight": "#fb923c",
+      "white": "#ffffff",
+      "black": "#000000"
+    },
+    "gradients": {
+      "ctaButton": "from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700",
+      "neonGradient": "radial from white-center to orange-500 edge",
+      "heroBackground": "black with orange SVG thread overlays"
+    },
+    "usage": {
+      "pageBg": "black (#000)",
+      "text": "white or white/70 on dark backgrounds",
+      "cta": "Orange-500 background with white text",
+      "badge": "white/10 with white/20 border (glassmorphism)"
+    }
+  },
+  "typography": {
+    "fontSans": "Geist (via next/font/local)",
+    "fontMono": "Geist Mono (via next/font/local)",
+    "headingScale": {
+      "hero": "text-4xl sm:text-5xl md:text-6xl lg:text-8xl",
+      "subhero": "font-bold leading-tight"
+    },
+    "bodyScale": {
+      "base": "text-sm sm:text-base lg:text-2xl",
+      "muted": "text-white/70"
+    },
+    "specialEffects": {
+      "lineShadowText": "LineShadowText component with italic + font-light for hero keywords",
+      "shimmerButton": "ShimmerButton component for CTAs"
+    }
+  },
+  "spacing": {
+    "pageHorizontalPadding": "px-4 sm:px-6 lg:px-12",
+    "sectionContentPadding": "pl-6 sm:pl-12 lg:pl-20"
+  },
+  "borderRadius": {
+    "base": "0.625rem",
+    "sm": "calc(0.625rem - 4px)",
+    "md": "calc(0.625rem - 2px)",
+    "lg": "0.625rem",
+    "xl": "calc(0.625rem + 4px)",
+    "buttons": "rounded-xl or rounded-lg",
+    "badges": "rounded-full"
+  },
+  "animations": {
+    "lineShadow": "line-shadow 15s linear infinite",
+    "shimmerSlide": "shimmer-slide var(--speed) ease-in-out infinite alternate",
+    "spinAround": "spin-around calc(var(--speed) * 2) infinite linear",
+    "neonThreads": "SVG animateMotion on bezier paths, 4-6s duration",
+    "buttonHover": "hover:scale-105 hover:-translate-y-0.5 transition-all duration-300"
+  },
+  "shadows": {
+    "orangeGlow": "shadow-lg shadow-orange-500/25 hover:shadow-xl hover:shadow-orange-500/40"
+  }
+}
